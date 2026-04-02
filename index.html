@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Painel Oficial da Fofoca</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bangers&family=Space+Grotesk:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="bg-shape bg-shape-1" aria-hidden="true"></div>
+    <div class="bg-shape bg-shape-2" aria-hidden="true"></div>
+
+    <main class="container">
+      <header>
+        <p class="tag">Monitoramento 24/7</p>
+        <h1 class="title">Stenio já saiu do armário?</h1>
+        <p class="emoji-strip" aria-hidden="true">🌈 💅 🥖 🤨 🥛</p>
+      </header>
+
+      <section class="card" aria-live="polite">
+        <p class="status-label">Status atual:</p>
+        <p class="status" id="statusText">carregando...</p>
+        <p class="hint">continuaremos monitorando....</p>
+        <p class="hint" id="lastCheck">ultima verificacao: carregando...</p>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
